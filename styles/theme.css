@@ -22,6 +22,8 @@
   --spacing-400: 2rem;
   --spacing-500: 3rem;
 
+  --bg-pattern-mobile: url("../assets/images/background-pattern-mobile.svg");
+  --bg-pattern-desktop: url("../assets/images/background-pattern-desktop.svg");
   --bg-open-button: url("../assets/images/icon-plus.svg");
   --bg-close-button: url("../assets/images/icon-minus.svg");
 }
