@@ -10,11 +10,12 @@
   --color-white: hsl(0, 100%, 100%);
   --color-purple-100: hsl(275, 100%, 97%);
   --color-purple-600: hsl(292, 16%, 49%);
+  --color-purple-800: hsl(281, 83%, 54%);
   --color-purple-950: hsl(292, 42%, 14%);
 
-  --text-display: 700 2.5rem/1.2 var(--font-family);
-  --text-heading: 600 1.5rem/1.2 var(--font-family);
-  --text-body: 400 1rem/1.5 var(--font-family);
+  --text-display: 700 2rem/1.2 var(--font-family);
+  --text-heading: 600 1rem/1.2 var(--font-family);
+  --text-body: 400 0.875rem/1.5 var(--font-family);
 
   --spacing-100: 0.5rem;
   --spacing-200: 1rem;
@@ -26,4 +27,12 @@
   --bg-pattern-desktop: url("../assets/images/background-pattern-desktop.svg");
   --bg-open-button: url("../assets/images/icon-plus.svg");
   --bg-close-button: url("../assets/images/icon-minus.svg");
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --text-display: 700 2.5rem/1.2 var(--font-family);
+    --text-heading: 600 1.125rem/1.2 var(--font-family);
+    --text-body: 400 1rem/1.5 var(--font-family);
+  }
 }
