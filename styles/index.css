@@ -1,2 +1,136 @@
 @import url("./base.css");
 @import url("./theme.css");
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: var(--font-family);
+  background-color: var(--color-purple-100);
+  background-image: var(--bg-pattern-mobile);
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-position: top left;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-300);
+  width: 90%;
+  padding: var(--spacing-300);
+  border-radius: 0.5rem;
+  background-color: var(--color-white);
+  box-shadow: 0 2rem 1rem hsla(292, 16%, 49%, 0.1);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-300);
+}
+
+.header img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.header__title {
+  font: var(--text-display);
+  color: var(--color-purple-950);
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.faq-list__item {
+  padding-block: var(--spacing-300);
+  border-bottom: 1px solid var(--color-purple-100);
+}
+
+.faq-list__item:first-child {
+  padding-block-start: 0;
+}
+
+.faq-list__item:last-child {
+  padding-block-end: 0;
+  border-bottom: none;
+}
+
+.faq__question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-300);
+  width: 100%;
+  font: var(--text-heading);
+  color: var(--color-purple-950);
+  cursor: pointer;
+}
+
+.faq__question::after {
+  content: var(--bg-open-button);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2rem;
+}
+
+.faq[open] .faq__question::after {
+  content: var(--bg-close-button);
+}
+
+.faq__question:hover,
+.faq__question:focus {
+  color: var(--color-purple-800);
+  outline: none;
+}
+
+.faq__answer {
+  margin-block-start: var(--spacing-300);
+  font: var(--text-body);
+  color: var(--color-purple-600);
+}
+
+@media (min-width: 48rem) {
+  body {
+    background-image: var(--bg-pattern-desktop);
+    background-size: 100% auto;
+    background-position: top right;
+  }
+
+  .container {
+    gap: var(--spacing-400);
+    max-width: 38rem;
+    padding-block-start: var(--spacing-400);
+    padding-inline: var(--spacing-400);
+  }
+
+  .header img {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .faq-question::after {
+    width: 2.5rem;
+  }
+}
